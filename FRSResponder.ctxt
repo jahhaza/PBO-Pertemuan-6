@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=FRSResponder
+comment1.params=
+comment1.target=FRSResponder()
+comment2.params=
+comment2.target=void\ setupResponses()
+comment3.params=input
+comment3.target=java.lang.String\ getResponse(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String\ getDefaultResponse()
+comment5.params=
+comment5.target=void\ showHelp()
+numComments=6

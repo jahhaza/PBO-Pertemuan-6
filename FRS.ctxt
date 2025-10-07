@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=FRS
+comment1.params=mahasiswa
+comment1.target=FRS(Mahasiswa)
+comment2.params=mk
+comment2.target=boolean\ tambahMataKuliah(MataKuliah)
+comment3.params=
+comment3.target=void\ displayFRS()
+numComments=4

@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Mahasiswa
+comment1.params=nrp\ nama\ semester
+comment1.target=Mahasiswa(java.lang.String,\ java.lang.String,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getNrp()
+comment3.params=
+comment3.target=java.lang.String\ getNama()
+comment4.params=
+comment4.target=int\ getSemester()
+comment5.params=
+comment5.target=java.util.List\ getMataKuliahDiambil()
+comment6.params=
+comment6.target=void\ displayInfo()
+numComments=7
